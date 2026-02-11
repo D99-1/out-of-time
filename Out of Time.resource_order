@@ -1,0 +1,14 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
+    {"name":"Sprite","order":1,"path":"folders/Sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"controller","order":3,"path":"objects/controller/controller.yy",},
+    {"name":"oSolid","order":2,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oStar","order":4,"path":"objects/oStar/oStar.yy",},
+    {"name":"oWall","order":1,"path":"objects/oWall/oWall.yy",},
+    {"name":"sStar","order":2,"path":"sprites/sStar/sStar.yy",},
+    {"name":"sWall","order":1,"path":"sprites/sWall/sWall.yy",},
+  ],
+}
